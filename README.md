@@ -14,8 +14,3 @@
 ## Run
 Open any practical's `index.html` in a browser, or use the VS Code Live Server extension.
 
-## Before submission
-- Replace image placeholders with your own photo (`profile.jpg`).
-- Add your real GitHub/LinkedIn URL and contact details where marked.
-- Test each practical in a browser.
-- Upload this complete folder to a **Public** GitHub repository named `web-development-practicals`.
