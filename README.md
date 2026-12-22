@@ -2,7 +2,7 @@
 
 **Student:** Ravi Ranjan  
 **Course:** B.Tech CSE  
-**University:** Rungta International Skills University
+**University:** Rungta International Skills University 
 **ERP:** RU-26-02020
 
 ## Practicals
