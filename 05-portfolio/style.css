@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #243247; background: #f4f7fb; }
+header { background: #142d4e; color: white; text-align: center; padding: 28px 15px; }
+header h1 { margin: 0; }
+nav { margin-top: 18px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+nav a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 5px; }
+nav a:hover { background: #f0b429; color: #142d4e; }
+main { max-width: 950px; margin: auto; padding: 20px; }
+section { background: white; margin: 20px 0; padding: 24px; border-radius: 10px; box-shadow: 0 2px 8px #0000000d; }
+section h2 { color: #185abc; margin-top: 0; }
+.hero { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; }
+.profile { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 4px solid #dce8fa; }
+.project { border-left: 4px solid #185abc; padding: 8px 16px; margin: 12px 0; background: #f5f8fd; }
+button { background: #185abc; color: white; border: 0; padding: 11px 16px; border-radius: 5px; cursor: pointer; }
+button:hover { background: #123b68; }
+footer { background: #142d4e; color: white; text-align: center; padding: 12px; }
+@media (max-width: 600px) { .hero { flex-direction: column; text-align: center; } }
