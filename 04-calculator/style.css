@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #eef2f7; padding: 25px; }
+.calculator { max-width: 420px; margin: 40px auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 3px 12px #0002; }
+label { display: block; margin-top: 14px; }
+input { width: 100%; padding: 10px; margin-top: 6px; box-sizing: border-box; }
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+button { padding: 12px; border: 0; border-radius: 5px; background: #185abc; color: white; cursor: pointer; }
+button:hover { background: #123b68; }
+#result { overflow-wrap: anywhere; }
