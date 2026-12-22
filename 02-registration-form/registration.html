@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f5f9; margin: 30px; }
+    form, table { background: white; padding: 20px; max-width: 520px; border-radius: 8px; }
+    label { display: block; margin-top: 12px; }
+    input, select { padding: 8px; width: 100%; box-sizing: border-box; margin-top: 5px; }
+    input[type="radio"] { width: auto; }
+    button { margin-top: 16px; padding: 10px 18px; background: #185abc; color: white; border: 0; border-radius: 4px; }
+    table { margin-top: 24px; border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #777; padding: 10px; text-align: left; }
+    th { background: #dce8fa; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form id="registrationForm">
+    <label for="name">Full Name</label>
+    <input id="name" name="name" type="text" required>
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+    <label for="dob">Date of Birth</label>
+    <input id="dob" name="dob" type="date" required>
+
+    <label>Gender</label>
+    <input id="male" name="gender" type="radio" value="Male" required>
+    <label for="male" style="display:inline">Male</label>
+    <input id="female" name="gender" type="radio" value="Female">
+    <label for="female" style="display:inline">Female</label>
+    <input id="other" name="gender" type="radio" value="Other">
+    <label for="other" style="display:inline">Other</label>
+
+    <label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option>B.Tech CSE</option>
+      <option>B.Tech ECE</option>
+      <option>BCA</option>
+      <option>MCA</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Student Details</h2>
+  <table>
+    <thead><tr><th>Name</th><th>Roll Number</th><th>Course</th></tr></thead>
+    <tbody>
+      <tr><td>Ravi Ranjan</td><td>RU-26-02020</td><td>B.Tech CSE</td></tr>
+      <tr><td>Student Two</td><td>RU-26-00002</td><td>B.Tech CSE</td></tr>
+      <tr><td>Student Three</td><td>RU-26-00003</td><td>BCA</td></tr>
+    </tbody>
+  </table>
+  <script>
+    document.getElementById("registrationForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Registration form submitted successfully!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
